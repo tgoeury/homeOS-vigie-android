@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vigie</string>
+    <string name="channel_triage">Situations à classer</string>
+    <string name="channel_triage_description">Alertes en attente et situations à classer</string>
+</resources>

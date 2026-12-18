@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Le serveur est joint sur le réseau domestique (ou par VPN), en HTTP : son adresse
+     n'est pas connue à la compilation, d'où l'autorisation générale du trafic en clair. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
